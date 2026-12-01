@@ -195,6 +195,14 @@ const paths: Record<string, ReactNode> = {
       <line x1="48" y1="44" x2="52" y2="46" {...common} />
     </>
   ),
+  push_up: (
+    <>
+      <circle cx="12" cy="30" r="4" {...common} />
+      <line x1="16" y1="32" x2="52" y2="40" {...common} />
+      <line x1="20" y1="34" x2="14" y2="44" {...common} />
+      <line x1="40" y1="38" x2="44" y2="48" {...common} />
+    </>
+  ),
   crunch: (
     <>
       <path d="M10 42 Q24 38 28 28" {...common} />

@@ -1,6 +1,6 @@
 import type { ScheduleSlot, WorkoutTemplate } from '../types';
 
-// Programme Push / Pull / Legs — 45 minutes maximum échauffement compris.
+// Programme Push / Pull / Legs — entre 50 et 55 minutes échauffement compris.
 // Construit exclusivement avec le matériel de l'Espace Sportif Pontoise.
 // Séries en double progression : 3 séries pour les mouvements polyarticulaires
 // (8-12 reps), 2 séries pour l'isolation. Phase d'apprentissage technique
@@ -21,11 +21,12 @@ export const templates: WorkoutTemplate[] = [
     exercises: [
       { exerciseId: 'push_developpe_couche_halteres', sets: 3, repsMin: 8, repsMax: 12, restSeconds: 90, estimatedMinutes: 10 },
       { exerciseId: 'push_developpe_epaules_halteres', sets: 3, repsMin: 8, repsMax: 12, restSeconds: 90, estimatedMinutes: 9 },
-      { exerciseId: 'push_butterfly', sets: 2, repsMin: 10, repsMax: 15, restSeconds: 60, estimatedMinutes: 6 },
+      { exerciseId: 'push_butterfly', sets: 3, repsMin: 10, repsMax: 15, restSeconds: 60, estimatedMinutes: 8 },
       { exerciseId: 'push_extension_triceps_poulie', sets: 2, repsMin: 10, repsMax: 15, restSeconds: 60, estimatedMinutes: 6 },
-      { exerciseId: 'push_elevations_laterales', sets: 2, repsMin: 12, repsMax: 15, restSeconds: 45, estimatedMinutes: 5 },
+      { exerciseId: 'push_elevations_laterales', sets: 3, repsMin: 12, repsMax: 15, restSeconds: 45, estimatedMinutes: 7 },
+      { exerciseId: 'push_pompes', sets: 3, repsMin: 12, repsMax: 20, restSeconds: 60, estimatedMinutes: 7, notes: 'Finisseur à la fin de la séance. Si 20 reps atteintes sur les 3 séries, surélever les pieds pour augmenter la difficulté.' },
     ],
-    estimatedTotalMinutes: 41,
+    estimatedTotalMinutes: 52,
   },
   {
     id: 'tpl_pull',
@@ -41,11 +42,12 @@ export const templates: WorkoutTemplate[] = [
     exercises: [
       { exerciseId: 'pull_tirage_vertical_poulie', sets: 3, repsMin: 8, repsMax: 12, restSeconds: 90, estimatedMinutes: 10 },
       { exerciseId: 'pull_tirage_horizontal_poulie', sets: 3, repsMin: 8, repsMax: 12, restSeconds: 90, estimatedMinutes: 9, notes: 'Si la poulie n’a pas la bonne configuration, remplacer par Rowing haltère.' },
-      { exerciseId: 'pull_oiseau_halteres', sets: 2, repsMin: 12, repsMax: 15, restSeconds: 60, estimatedMinutes: 6 },
+      { exerciseId: 'pull_rowing_haltere', sets: 2, repsMin: 10, repsMax: 12, restSeconds: 60, estimatedMinutes: 7 },
+      { exerciseId: 'pull_oiseau_halteres', sets: 3, repsMin: 12, repsMax: 15, restSeconds: 60, estimatedMinutes: 8 },
       { exerciseId: 'pull_curl_biceps_halteres', sets: 2, repsMin: 10, repsMax: 12, restSeconds: 60, estimatedMinutes: 5 },
-      { exerciseId: 'pull_curl_marteau', sets: 2, repsMin: 10, repsMax: 12, restSeconds: 45, estimatedMinutes: 5 },
+      { exerciseId: 'pull_curl_marteau', sets: 3, repsMin: 10, repsMax: 12, restSeconds: 45, estimatedMinutes: 7 },
     ],
-    estimatedTotalMinutes: 40,
+    estimatedTotalMinutes: 51,
   },
   {
     id: 'tpl_legs',
@@ -61,12 +63,13 @@ export const templates: WorkoutTemplate[] = [
     exercises: [
       { exerciseId: 'legs_goblet_squat', sets: 3, repsMin: 8, repsMax: 12, restSeconds: 90, estimatedMinutes: 10 },
       { exerciseId: 'legs_solevé_terre_roumain', sets: 3, repsMin: 8, repsMax: 12, restSeconds: 90, estimatedMinutes: 10 },
-      { exerciseId: 'legs_extension_cuisses_machine', sets: 2, repsMin: 12, repsMax: 15, restSeconds: 60, estimatedMinutes: 6 },
+      { exerciseId: 'legs_fentes_halteres', sets: 2, repsMin: 10, repsMax: 12, restSeconds: 90, estimatedMinutes: 7, notes: 'Reps par jambe.' },
+      { exerciseId: 'legs_extension_cuisses_machine', sets: 3, repsMin: 12, repsMax: 15, restSeconds: 60, estimatedMinutes: 8 },
       { exerciseId: 'legs_pont_fessier', sets: 2, repsMin: 12, repsMax: 15, restSeconds: 45, estimatedMinutes: 5 },
       { exerciseId: 'legs_mollets_debout', sets: 2, repsMin: 15, repsMax: 20, restSeconds: 45, estimatedMinutes: 4 },
       { exerciseId: 'legs_gainage_planche', sets: 2, repsMin: 30, repsMax: 45, restSeconds: 30, estimatedMinutes: 3, notes: 'Reps = secondes de maintien.' },
     ],
-    estimatedTotalMinutes: 43,
+    estimatedTotalMinutes: 52,
   },
 ];
 

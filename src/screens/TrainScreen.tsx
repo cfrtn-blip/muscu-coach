@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useRef, useState } from 'react';
 import { Card, Screen, SectionTitle } from '../components/ui';
+import { getTemplateBySessionType } from '../data/program';
 import { getActiveWorkoutSession, startWorkoutSession } from '../db/queries';
 import { sessionTypeMeta } from '../lib/sessionTypeMeta';
 import type { SessionType } from '../types';
@@ -60,7 +61,9 @@ export function TrainScreen({ pendingStart, onPendingConsumed }: Props) {
                 <p className="font-semibold" style={{ color: sessionTypeMeta[type].color }}>
                   {sessionTypeMeta[type].label}
                 </p>
-                <p className="text-xs text-[var(--text-dim)]">45 min max, échauffement compris</p>
+                <p className="text-xs text-[var(--text-dim)]">
+                  {getTemplateBySessionType(type)?.estimatedTotalMinutes} min, échauffement compris
+                </p>
               </div>
             </Card>
           </button>

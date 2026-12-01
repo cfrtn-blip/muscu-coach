@@ -37,7 +37,7 @@ sur l'appareil (IndexedDB).
 Le programme utilise exclusivement le matériel disponible à l'Espace
 Sportif Pontoise (haltères, kettlebells, banc, banc de développé avec
 assistance, butterfly, machine d'extension de cuisses, poulie) et des
-exercices au poids du corps. Chaque séance tient en 45 minutes maximum,
+exercices au poids du corps. Chaque séance dure entre 50 et 55 minutes,
 échauffement compris.
 
 ## Stack technique

@@ -155,6 +155,27 @@ export const exercises: Exercise[] = [
     ],
     alternatives: ['push_extension_triceps_poulie'],
   },
+  {
+    id: 'push_pompes',
+    name: 'Pompes',
+    sessionType: 'push',
+    primaryMuscles: ['pectoraux'],
+    secondaryMuscles: ['triceps', 'epaules', 'abdominaux'],
+    equipment: ['poids_du_corps'],
+    isCompound: true,
+    isBodyweight: true,
+    imageKey: 'push_up',
+    instructions: [
+      'Mains au sol légèrement plus larges que les épaules, corps aligné des talons à la tête.',
+      'Descendre en fléchissant les coudes jusqu’à ce que la poitrine frôle le sol.',
+      'Repousser le sol en expirant jusqu’à l’extension complète des bras.',
+    ],
+    commonMistakes: [
+      'Laisser les hanches s’affaisser ou monter trop haut.',
+      'Ne pas descendre assez bas (amplitude partielle).',
+    ],
+    alternatives: ['push_developpe_couche_halteres'],
+  },
 
   // ───────────────────────── PULL ─────────────────────────
   {
