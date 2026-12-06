@@ -18,6 +18,10 @@ function App() {
     setTab('train');
   }
 
+  function resumeSession() {
+    setTab('train');
+  }
+
   return (
     <>
       {tab === 'home' && <HomeScreen onStartSession={startSession} />}
@@ -25,7 +29,7 @@ function App() {
       {tab === 'train' && (
         <TrainScreen pendingStart={pendingStart} onPendingConsumed={() => setPendingStart(null)} />
       )}
-      {tab === 'progress' && <ProgressScreen />}
+      {tab === 'progress' && <ProgressScreen onResumeSession={resumeSession} />}
       {tab === 'profile' && <ProfileScreen />}
       <TabBar active={tab} onChange={setTab} />
     </>

@@ -11,9 +11,9 @@ import {
   XAxis,
   YAxis,
 } from 'recharts';
-import { Card, EmptyState, Screen, SectionTitle } from '../components/ui';
+import { Button, Card, EmptyState, Screen, SectionTitle } from '../components/ui';
 import { getExerciseById } from '../data/exercises';
-import { getAllRunSessions, getAllWorkoutSessions } from '../db/queries';
+import { getActiveWorkoutSession, getAllRunSessions, getAllWorkoutSessions, reopenWorkoutSession } from '../db/queries';
 import { formatDateFr, isWithinRange, type TimeRange } from '../lib/date';
 import { sessionTypeMeta } from '../lib/sessionTypeMeta';
 import {
@@ -32,11 +32,27 @@ const ranges: { key: TimeRange; label: string }[] = [
 
 const chartColors = { grid: '#242d38', text: '#8b96a3' };
 
-export function ProgressScreen() {
+interface Props {
+  onResumeSession: () => void;
+}
+
+export function ProgressScreen({ onResumeSession }: Props) {
   const allSessions = useLiveQuery(() => getAllWorkoutSessions(), []) ?? [];
   const allRuns = useLiveQuery(() => getAllRunSessions(), []) ?? [];
+  const activeSession = useLiveQuery(() => getActiveWorkoutSession(), []);
   const [range, setRange] = useState<TimeRange>('3m');
   const [exerciseId, setExerciseId] = useState<string | null>(null);
+
+  async function resume(sessionId: string) {
+    if (activeSession && activeSession.id !== sessionId) {
+      const ok = window.confirm(
+        `Une séance ${sessionTypeMeta[activeSession.sessionType].label} est déjà en cours. L'abandonner pour reprendre celle-ci à la place ?`,
+      );
+      if (!ok) return;
+    }
+    await reopenWorkoutSession(sessionId);
+    onResumeSession();
+  }
 
   const completed = allSessions.filter((s) => s.status === 'completed');
   const filteredSessions = completed.filter((s) => isWithinRange(s.startedAt, range));
@@ -255,6 +271,9 @@ export function ProgressScreen() {
                     ? `${Math.round((new Date(s.finishedAt).getTime() - new Date(s.startedAt).getTime()) / 60000)} min`
                     : '—'}
                 </p>
+                <Button variant="ghost" className="mt-2 px-0 text-xs" onClick={() => resume(s.id)}>
+                  Reprendre / modifier cette séance
+                </Button>
               </Card>
             ))}
         </div>

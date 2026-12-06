@@ -203,6 +203,14 @@ const paths: Record<string, ReactNode> = {
       <line x1="40" y1="38" x2="44" y2="48" {...common} />
     </>
   ),
+  hip_adduction: (
+    <>
+      <rect x="10" y="12" width="44" height="8" rx="3" {...common} />
+      <line x1="24" y1="20" x2="18" y2="40" {...common} />
+      <line x1="40" y1="20" x2="46" y2="40" {...common} />
+      <path d="M18 40 Q32 30 46 40" {...common} />
+    </>
+  ),
   crunch: (
     <>
       <path d="M10 42 Q24 38 28 28" {...common} />

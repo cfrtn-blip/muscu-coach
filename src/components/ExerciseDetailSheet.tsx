@@ -14,6 +14,7 @@ const muscleLabels: Record<string, string> = {
   fessiers: 'Fessiers',
   mollets: 'Mollets',
   abdominaux: 'Abdominaux',
+  adducteurs: 'Adducteurs',
 };
 
 const equipmentLabels: Record<string, string> = {
@@ -23,6 +24,7 @@ const equipmentLabels: Record<string, string> = {
   banc_assiste: 'Banc à assistance',
   butterfly: 'Butterfly (pec deck)',
   leg_extension: 'Machine extension de cuisses',
+  adducteurs_abducteurs: 'Machine adducteurs/abducteurs',
   poulie: 'Poulie',
   poids_du_corps: 'Poids du corps',
   rameur: 'Rameur',

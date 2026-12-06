@@ -114,12 +114,12 @@ export function WorkoutSessionView({ session, onFinished }: Props) {
   }
 
   async function finish(status: 'completed' | 'abandoned') {
-    if (status === 'abandoned') {
-      const ok = window.confirm(
-        'Abandonner la séance ? Les séries déjà enregistrées seront conservées.',
-      );
-      if (!ok) return;
-    }
+    const ok = window.confirm(
+      status === 'abandoned'
+        ? 'Abandonner la séance ? Les séries déjà enregistrées seront conservées.'
+        : 'Terminer la séance ? Tu pourras la reprendre depuis l\'onglet Progression si besoin.',
+    );
+    if (!ok) return;
     await finishWorkoutSession(session.id, status);
     onFinished();
   }

@@ -11,7 +11,8 @@ export type MuscleGroup =
   | 'ischios'
   | 'fessiers'
   | 'mollets'
-  | 'abdominaux';
+  | 'abdominaux'
+  | 'adducteurs';
 
 export type SessionType = 'push' | 'pull' | 'legs' | 'course';
 
@@ -22,6 +23,7 @@ export type Equipment =
   | 'banc_assiste'
   | 'butterfly'
   | 'leg_extension'
+  | 'adducteurs_abducteurs'
   | 'poulie'
   | 'poids_du_corps'
   | 'rameur'

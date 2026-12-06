@@ -174,6 +174,18 @@ export async function getLastCompletedSetsForExercise(
   return [];
 }
 
+export async function reopenWorkoutSession(sessionId: string): Promise<void> {
+  const [session, active] = await Promise.all([db.workoutSessions.get(sessionId), getActiveWorkoutSession()]);
+  if (!session) return;
+  if (active && active.id !== sessionId) {
+    await db.workoutSessions.update(active.id, {
+      status: 'abandoned',
+      finishedAt: active.finishedAt ?? new Date().toISOString(),
+    });
+  }
+  await db.workoutSessions.update(sessionId, { status: 'in_progress', finishedAt: null });
+}
+
 export async function deleteWorkoutSession(sessionId: string): Promise<void> {
   await db.workoutSessions.delete(sessionId);
 }

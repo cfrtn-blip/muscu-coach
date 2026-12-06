@@ -19,6 +19,7 @@ const muscleGroups: { key: MuscleGroup; label: string }[] = [
   { key: 'fessiers', label: 'Fessiers' },
   { key: 'mollets', label: 'Mollets' },
   { key: 'abdominaux', label: 'Abdominaux' },
+  { key: 'adducteurs', label: 'Adducteurs' },
 ];
 
 const sessionOptions: { value: SessionType | 'none'; label: string }[] = [
