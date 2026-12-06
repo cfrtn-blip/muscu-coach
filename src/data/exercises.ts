@@ -414,6 +414,27 @@ export const exercises: Exercise[] = [
     alternatives: ['legs_adducteurs_abducteurs_machine'],
   },
   {
+    id: 'legs_leg_curl_machine',
+    name: 'Leg curl (ischio-jambiers) à la machine',
+    sessionType: 'legs',
+    primaryMuscles: ['ischios'],
+    secondaryMuscles: ['mollets'],
+    equipment: ['leg_curl'],
+    isCompound: false,
+    isBodyweight: false,
+    imageKey: 'leg_curl_machine',
+    instructions: [
+      'Installé sur la machine, chevilles placées sous (ou sur, selon le modèle) les rouleaux.',
+      'Fléchir les genoux pour amener les talons vers les fessiers, en expirant.',
+      'Redescendre lentement sans laisser retomber la charge.',
+    ],
+    commonMistakes: [
+      'Cambrer ou décoller le bas du dos en fin de mouvement.',
+      'Utiliser l’élan au lieu d’un mouvement contrôlé.',
+    ],
+    alternatives: ['legs_solevé_terre_roumain'],
+  },
+  {
     id: 'legs_adducteurs_abducteurs_machine',
     name: 'Adducteurs / Abducteurs à la machine',
     sessionType: 'legs',

@@ -203,6 +203,15 @@ const paths: Record<string, ReactNode> = {
       <line x1="40" y1="38" x2="44" y2="48" {...common} />
     </>
   ),
+  leg_curl_machine: (
+    <>
+      <rect x="10" y="12" width="30" height="8" rx="3" {...common} />
+      <line x1="20" y1="20" x2="20" y2="34" {...common} />
+      <path d="M20 34 L40 34" {...common} />
+      <path d="M40 34 Q48 34 48 26" {...common} />
+      <circle cx="48" cy="24" r="3" {...common} />
+    </>
+  ),
   hip_adduction: (
     <>
       <rect x="10" y="12" width="44" height="8" rx="3" {...common} />

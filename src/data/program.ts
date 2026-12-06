@@ -65,11 +65,12 @@ export const templates: WorkoutTemplate[] = [
       { exerciseId: 'legs_solevé_terre_roumain', sets: 3, repsMin: 8, repsMax: 12, restSeconds: 90, estimatedMinutes: 10 },
       { exerciseId: 'legs_fentes_halteres', sets: 2, repsMin: 10, repsMax: 12, restSeconds: 90, estimatedMinutes: 7, notes: 'Reps par jambe.' },
       { exerciseId: 'legs_extension_cuisses_machine', sets: 3, repsMin: 12, repsMax: 15, restSeconds: 60, estimatedMinutes: 8 },
+      { exerciseId: 'legs_leg_curl_machine', sets: 2, repsMin: 10, repsMax: 12, restSeconds: 60, estimatedMinutes: 6 },
       { exerciseId: 'legs_adducteurs_abducteurs_machine', sets: 2, repsMin: 12, repsMax: 15, restSeconds: 45, estimatedMinutes: 5 },
       { exerciseId: 'legs_mollets_debout', sets: 2, repsMin: 15, repsMax: 20, restSeconds: 45, estimatedMinutes: 4 },
       { exerciseId: 'legs_gainage_planche', sets: 2, repsMin: 30, repsMax: 45, restSeconds: 30, estimatedMinutes: 3, notes: 'Reps = secondes de maintien.' },
     ],
-    estimatedTotalMinutes: 52,
+    estimatedTotalMinutes: 58,
   },
 ];
 

@@ -23,6 +23,7 @@ export type Equipment =
   | 'banc_assiste'
   | 'butterfly'
   | 'leg_extension'
+  | 'leg_curl'
   | 'adducteurs_abducteurs'
   | 'poulie'
   | 'poids_du_corps'

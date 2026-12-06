@@ -24,6 +24,7 @@ const equipmentLabels: Record<string, string> = {
   banc_assiste: 'Banc à assistance',
   butterfly: 'Butterfly (pec deck)',
   leg_extension: 'Machine extension de cuisses',
+  leg_curl: 'Machine leg curl (ischio-jambiers)',
   adducteurs_abducteurs: 'Machine adducteurs/abducteurs',
   poulie: 'Poulie',
   poids_du_corps: 'Poids du corps',
